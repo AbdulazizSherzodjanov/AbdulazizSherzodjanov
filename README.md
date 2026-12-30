@@ -1,5 +1,5 @@
 ## Hi ! <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="30px">
-I'm Abdulaziz, 19 years old a Back end developer from Uzbekistan 
+I'm Abdulaziz, 19 years old a Back end developer from Uzbekistan, based in Poland
 ## 👨‍💻 Technologies
 ![image](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
